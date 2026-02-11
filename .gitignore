@@ -1,0 +1,21 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Next
+.next
+out
+
+# env
+.env
+.env.local
+.env.*.local
+
+# WhatsApp session (sensitive)
+.wwebjs_auth
+.wwebjs_cache
+
+# misc
+*.log
+.DS_Store
